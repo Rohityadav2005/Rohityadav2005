@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Rohit Yadav
+#  Hi, I'm Rohit
 
 <h3 align="center">
   AI Engineer | Agentic AI | Machine Learning | Backend Development
